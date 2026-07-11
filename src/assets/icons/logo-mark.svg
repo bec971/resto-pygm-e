@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="logoMarkTitle">
+  <title id="logoMarkTitle">La Petite Pygmée — emblème</title>
+
+  <!-- Anneaux -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#2B1A12" stroke-width="5"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#C1631F" stroke-width="2"/>
+
+  <!-- Sol / horizon -->
+  <path d="M28 138 Q100 152 172 138" fill="none" stroke="#3F6B35" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Feuille de bananier stylisée -->
+  <g stroke="#3F6B35" stroke-width="2" fill="#3F6B35" fill-opacity="0.12" stroke-linejoin="round">
+    <path d="M62 136 C48 118 48 88 66 62 C74 92 72 116 62 136 Z"/>
+    <path d="M76 136 C64 112 66 84 82 58 C88 90 86 114 76 136 Z"/>
+    <path d="M62 136 L66 62 M76 136 L82 58" stroke-width="1.4"/>
+  </g>
+
+  <!-- Marmite -->
+  <g stroke="#2B1A12" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- vapeur / flamme -->
+    <path d="M112 46 C108 54 118 58 114 68 C111 74 118 78 116 86" stroke="#C1631F"/>
+    <!-- couvercle -->
+    <ellipse cx="112" cy="92" rx="26" ry="7" fill="#FAF8F3"/>
+    <path d="M104 92 Q112 82 120 92" />
+    <circle cx="112" cy="83" r="2.6" fill="#2B1A12"/>
+    <!-- corps -->
+    <path d="M86 94 C86 122 96 140 112 140 C128 140 138 122 138 94" fill="#FAF8F3"/>
+    <!-- anses -->
+    <path d="M86 100 C78 100 78 112 86 112" />
+    <path d="M138 100 C146 100 146 112 138 112" />
+    <!-- pieds -->
+    <path d="M100 140 L96 148 M124 140 L128 148" />
+  </g>
+
+  <!-- Silhouette au foulard -->
+  <g>
+    <path d="M148 140 C142 140 138 132 138 120 C138 104 146 90 150 80 C142 74 138 66 142 56 C146 46 158 40 168 44 C176 34 172 68 170 80 C176 92 178 108 174 122 C172 132 166 140 158 140 Z"
+      fill="#2B1A12"/>
+    <!-- boucle d'oreille -->
+    <circle cx="146" cy="96" r="4" fill="none" stroke="#D9A441" stroke-width="1.6"/>
+    <!-- foulard : bandes motif -->
+    <g fill="none" stroke-width="6">
+      <path d="M140 58 C150 50 164 48 170 52" stroke="#C1631F"/>
+      <path d="M138 66 C150 58 166 56 172 60" stroke="#3F6B35"/>
+      <path d="M137 74 C150 66 168 64 174 68" stroke="#D9A441"/>
+    </g>
+    <!-- petits motifs triangulaires -->
+    <g fill="#FAF8F3">
+      <path d="M148 65 l3 -4 l3 4 z"/>
+      <path d="M158 62 l3 -4 l3 4 z"/>
+      <path d="M150 73 l3 -4 l3 4 z"/>
+      <path d="M160 70 l3 -4 l3 4 z"/>
+    </g>
+  </g>
+
+  <!-- bol -->
+  <path d="M148 128 C148 136 156 140 162 138 C168 136 168 128 164 126 L150 126 Z" fill="#C1631F" stroke="#2B1A12" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

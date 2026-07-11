@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "dishOfDay": "Dish of the Day",
+    "reserve": "Reserve",
+    "order": "Order",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "common": {
+    "restaurantName": "La Petite Pygmée",
+    "tagline": "The authentic flavours of Cameroon",
+    "orderOnWhatsApp": "Order on WhatsApp",
+    "reserveOnWhatsApp": "Reserve on WhatsApp",
+    "callSecondary": "Alternate WhatsApp number",
+    "currency": "FCFA",
+    "loading": "Loading…",
+    "seeMenu": "See the menu",
+    "addToOrder": "Add to order",
+    "added": "Added",
+    "send": "Send",
+    "close": "Close",
+    "backHome": "Back to home"
+  },
+  "home": {
+    "heroTitle": "Cameroonian cuisine, served with heart",
+    "heroSubtitle": "A traditional restaurant in the heart of Mokolo, Bertoua — home-style slow-cooked dishes.",
+    "orderNow": "Order now",
+    "reserveTable": "Reserve a table",
+    "locationTitle": "Find us",
+    "locationText": "Mokolo neighbourhood, Bertoua, East Region, Cameroon",
+    "menuPreviewTitle": "Our specialities",
+    "openNow": "Open now",
+    "closedReopensAt": "Closed — reopens at 8:00 AM",
+    "howItWorksTitle": "How it works",
+    "step1Title": "Choose your dishes",
+    "step1Text": "Browse the menu and pick out your favourite dishes.",
+    "step2Title": "Send on WhatsApp",
+    "step2Text": "Your order goes out in one click, message already filled in.",
+    "step3Title": "Pick up in person",
+    "step3Text": "Come collect your order in Mokolo, Bertoua.",
+    "testimonialsTitle": "What our customers say",
+    "testimonial1": "The Ndolé here tastes just like my grandmother's.",
+    "testimonial1Author": "Regular customer",
+    "testimonial2": "Ordering on WhatsApp is so simple, the order arrives quickly.",
+    "testimonial2Author": "Customer from Mokolo",
+    "testimonial3": "Warm welcome and generous portions, we go back every week.",
+    "testimonial3Author": "Loyal customer"
+  },
+  "menu": {
+    "title": "Our menu",
+    "subtitle": "Traditional Cameroonian recipes, prepared fresh every day.",
+    "unavailable": "Unavailable today",
+    "empty": "No dishes available in this category right now."
+  },
+  "dishOfDay": {
+    "title": "Dish of the Day",
+    "subtitle": "Our selection of the day, prepared with fresh produce.",
+    "available": "Available today",
+    "empty": "No dish of the day has been announced yet. Check out our full menu."
+  },
+  "reserve": {
+    "title": "Reserve a table",
+    "subtitle": "Fill in the form, your request will be sent directly on WhatsApp.",
+    "name": "Full name",
+    "namePlaceholder": "Your name",
+    "date": "Date",
+    "time": "Time",
+    "guests": "Number of guests",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Allergies, special occasion, terrace table…",
+    "submit": "Send request on WhatsApp",
+    "messageIntro": "Hello, I would like to reserve a table at La Petite Pygmée.",
+    "messageName": "Name",
+    "messageDate": "Date",
+    "messageTime": "Time",
+    "messageGuests": "Number of guests",
+    "messageNotes": "Notes"
+  },
+  "order": {
+    "title": "Place an order",
+    "subtitle": "Choose your dishes, your order will be sent on WhatsApp.",
+    "yourOrder": "Your order",
+    "empty": "Your cart is empty. Add dishes from the menu.",
+    "total": "Estimated total",
+    "submit": "Send order on WhatsApp",
+    "messageIntro": "Hello, I would like to order:",
+    "messageTotal": "Estimated total"
+  },
+  "about": {
+    "title": "Our story",
+    "p1": "La Petite Pygmée was born from a wish to share the authentic flavours of Cameroon, straight from the family pots of the Mokolo neighbourhood in Bertoua.",
+    "p2": "Every dish is prepared with local produce, following recipes passed down through generations: Ndolé, Eru, Koki, corn Fufu and many more.",
+    "p3": "Our commitment: a traditional, generous and sincere cuisine, served in a warm and welcoming atmosphere.",
+    "valuesTitle": "Our values",
+    "value1Title": "Authenticity",
+    "value1Text": "Recipes true to Cameroonian culinary tradition.",
+    "value2Title": "Local produce",
+    "value2Text": "Fresh ingredients, carefully sourced from local producers.",
+    "value3Title": "Warm hospitality",
+    "value3Text": "A warm welcome, just like home."
+  },
+  "contact": {
+    "title": "Contact & Location",
+    "subtitle": "A question, a special request? Contact us directly.",
+    "address": "Address",
+    "addressText": "Mokolo neighbourhood, Bertoua, East Region, Cameroon",
+    "hours": "Opening hours",
+    "hoursText": "Every day, 8:00 AM – 10:00 PM",
+    "whatsappPrimary": "Primary WhatsApp",
+    "whatsappSecondary": "Secondary WhatsApp",
+    "mapTitle": "Find us on the map"
+  },
+  "footer": {
+    "quickLinks": "Quick links",
+    "contact": "Contact",
+    "legal": "Legal notice",
+    "legalText": "© {{year}} La Petite Pygmée. All rights reserved.",
+    "language": "Language"
+  }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 170" role="img" aria-labelledby="logoHorizTitle">
+  <title id="logoHorizTitle">La Petite Pygmée — Restaurant</title>
+
+  <g transform="translate(5,5)">
+    <circle cx="80" cy="80" r="74" fill="none" stroke="#2B1A12" stroke-width="4"/>
+    <circle cx="80" cy="80" r="67" fill="none" stroke="#C1631F" stroke-width="1.6"/>
+    <path d="M18 112 Q80 124 142 112" fill="none" stroke="#3F6B35" stroke-width="2.4" stroke-linecap="round"/>
+    <g stroke="#3F6B35" stroke-width="1.6" fill="#3F6B35" fill-opacity="0.12" stroke-linejoin="round">
+      <path d="M50 110 C38 95 38 70 54 48 C61 74 59 94 50 110 Z"/>
+      <path d="M62 110 C52 90 54 66 68 44 C73 72 71 92 62 110 Z"/>
+    </g>
+    <g stroke="#2B1A12" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M90 38 C87 45 95 48 92 56 C89 61 95 64 93 71" stroke="#C1631F"/>
+      <ellipse cx="90" cy="75" rx="21" ry="5.6" fill="#FAF8F3"/>
+      <path d="M84 75 Q90 67 96 75"/>
+      <path d="M69 76 C69 99 77 114 90 114 C103 114 111 99 111 76" fill="#FAF8F3"/>
+      <path d="M69 81 C63 81 63 91 69 91"/>
+      <path d="M111 81 C117 81 117 91 111 91"/>
+    </g>
+    <g>
+      <path d="M120 114 C115 114 112 108 112 98 C112 85 118 74 122 66 C116 61 112 55 116 47 C119 39 129 34 137 38 C143 30 140 57 138 66 C143 76 145 89 142 100 C140 108 135 114 129 114 Z" fill="#2B1A12"/>
+      <g fill="none" stroke-width="4.5">
+        <path d="M113 49 C121 43 132 41 137 45" stroke="#C1631F"/>
+        <path d="M112 55 C121 49 134 47 139 51" stroke="#3F6B35"/>
+        <path d="M111 61 C121 55 135 53 140 57" stroke="#D9A441"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="175" y="60" font-family="Playfair Display, serif" font-weight="600" font-size="22" letter-spacing="4" fill="#2B1A12">LA PETITE</text>
+  <text x="175" y="104" font-family="Playfair Display, serif" font-weight="700" font-size="46" fill="#2B1A12">PYGMÉE</text>
+  <line x1="176" y1="118" x2="480" y2="118" stroke="#D9A441" stroke-width="1.5"/>
+  <text x="175" y="138" font-family="Inter, sans-serif" font-weight="600" font-size="14" letter-spacing="3" fill="#3F6B35">RESTAURANT</text>
+  <text x="175" y="158" font-family="Inter, sans-serif" font-size="12" letter-spacing="0.5" fill="#2B1A12">Les saveurs authentiques du Cameroun</text>
+</svg>

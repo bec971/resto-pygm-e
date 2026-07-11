@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "dishOfDay": "Plat du jour",
+    "reserve": "Réserver",
+    "order": "Commander",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "common": {
+    "restaurantName": "La Petite Pygmée",
+    "tagline": "Les saveurs authentiques du Cameroun",
+    "orderOnWhatsApp": "Commander sur WhatsApp",
+    "reserveOnWhatsApp": "Réserver sur WhatsApp",
+    "callSecondary": "Autre numéro WhatsApp",
+    "currency": "FCFA",
+    "loading": "Chargement…",
+    "seeMenu": "Voir le menu",
+    "addToOrder": "Ajouter à la commande",
+    "added": "Ajouté",
+    "send": "Envoyer",
+    "close": "Fermer",
+    "backHome": "Retour à l'accueil"
+  },
+  "home": {
+    "heroTitle": "La cuisine camerounaise, servie avec le cœur",
+    "heroSubtitle": "Un restaurant traditionnel au cœur du quartier Mokolo, Bertoua — des plats mijotés comme à la maison.",
+    "orderNow": "Commander maintenant",
+    "reserveTable": "Réserver une table",
+    "locationTitle": "Où nous trouver",
+    "locationText": "Quartier Mokolo, Bertoua, Région de l'Est, Cameroun",
+    "menuPreviewTitle": "Nos spécialités",
+    "openNow": "Ouvert maintenant",
+    "closedReopensAt": "Fermé — réouvre à 8h00",
+    "howItWorksTitle": "Comment ça marche",
+    "step1Title": "Choisir vos plats",
+    "step1Text": "Parcourez le menu et repérez vos plats préférés.",
+    "step2Title": "Envoyer sur WhatsApp",
+    "step2Text": "Votre commande part en un clic, message déjà rempli.",
+    "step3Title": "Récupérer sur place",
+    "step3Text": "Passez récupérer votre commande à Mokolo, Bertoua.",
+    "testimonialsTitle": "Ce que disent nos clients",
+    "testimonial1": "Le Ndolé ici a exactement le goût de celui de ma grand-mère.",
+    "testimonial1Author": "Client régulier",
+    "testimonial2": "Commander sur WhatsApp est super simple, la commande arrive vite.",
+    "testimonial2Author": "Cliente du quartier Mokolo",
+    "testimonial3": "Accueil chaleureux et plats copieux, on y retourne chaque semaine.",
+    "testimonial3Author": "Client fidèle"
+  },
+  "menu": {
+    "title": "Notre menu",
+    "subtitle": "Des recettes traditionnelles camerounaises, préparées chaque jour.",
+    "unavailable": "Indisponible aujourd'hui",
+    "empty": "Aucun plat disponible dans cette catégorie pour le moment."
+  },
+  "dishOfDay": {
+    "title": "Plat du jour",
+    "subtitle": "Notre sélection du jour, préparée avec des produits frais.",
+    "available": "Disponible aujourd'hui",
+    "empty": "Aucun plat du jour n'a été annoncé pour aujourd'hui. Consultez notre menu complet."
+  },
+  "reserve": {
+    "title": "Réserver une table",
+    "subtitle": "Remplissez le formulaire, votre demande sera envoyée directement sur WhatsApp.",
+    "name": "Nom complet",
+    "namePlaceholder": "Votre nom",
+    "date": "Date",
+    "time": "Heure",
+    "guests": "Nombre de personnes",
+    "notes": "Remarques (optionnel)",
+    "notesPlaceholder": "Allergies, occasion spéciale, table en terrasse…",
+    "submit": "Envoyer la demande sur WhatsApp",
+    "messageIntro": "Bonjour, je souhaite réserver une table à La Petite Pygmée.",
+    "messageName": "Nom",
+    "messageDate": "Date",
+    "messageTime": "Heure",
+    "messageGuests": "Nombre de personnes",
+    "messageNotes": "Remarques"
+  },
+  "order": {
+    "title": "Passer commande",
+    "subtitle": "Choisissez vos plats, votre commande sera envoyée sur WhatsApp.",
+    "yourOrder": "Votre commande",
+    "empty": "Votre panier est vide. Ajoutez des plats depuis le menu.",
+    "total": "Total estimé",
+    "submit": "Envoyer la commande sur WhatsApp",
+    "messageIntro": "Bonjour, je souhaite commander :",
+    "messageTotal": "Total estimé"
+  },
+  "about": {
+    "title": "Notre histoire",
+    "p1": "La Petite Pygmée est née de l'envie de partager les saveurs authentiques du Cameroun, celles des marmites familiales du quartier Mokolo à Bertoua.",
+    "p2": "Chaque plat est préparé avec des produits locaux, selon des recettes transmises de génération en génération : Ndolé, Eru, Koki, Fufu de maïs et bien d'autres.",
+    "p3": "Notre engagement : une cuisine traditionnelle, généreuse et sincère, servie dans une ambiance chaleureuse et conviviale.",
+    "valuesTitle": "Nos valeurs",
+    "value1Title": "Authenticité",
+    "value1Text": "Des recettes fidèles à la tradition culinaire camerounaise.",
+    "value2Title": "Produits locaux",
+    "value2Text": "Des ingrédients frais, choisis avec soin auprès de producteurs locaux.",
+    "value3Title": "Convivialité",
+    "value3Text": "Un accueil chaleureux, comme à la maison."
+  },
+  "contact": {
+    "title": "Contact & Localisation",
+    "subtitle": "Une question, une envie particulière ? Contactez-nous directement.",
+    "address": "Adresse",
+    "addressText": "Quartier Mokolo, Bertoua, Région de l'Est, Cameroun",
+    "hours": "Horaires d'ouverture",
+    "hoursText": "Tous les jours, 8h00 – 22h00",
+    "whatsappPrimary": "WhatsApp principal",
+    "whatsappSecondary": "WhatsApp secondaire",
+    "mapTitle": "Nous trouver sur la carte"
+  },
+  "footer": {
+    "quickLinks": "Liens rapides",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "legalText": "© {{year}} La Petite Pygmée. Tous droits réservés.",
+    "language": "Langue"
+  }
+}

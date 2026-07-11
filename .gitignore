@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Variables d'environnement (clés Supabase) — ne jamais committer
+.env
+
+# Outillage IA local (skills Claude Code) — config machine, pas partie du site
+.claude/
+
+# Images écartées (ne représentent pas le restaurant, droits non vérifiés)
+public/images/_a_verifier/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

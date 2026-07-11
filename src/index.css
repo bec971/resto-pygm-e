@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@import "@fontsource/playfair-display/latin-500.css";
+@import "@fontsource/playfair-display/latin-600.css";
+@import "@fontsource/playfair-display/latin-700.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+
+@theme {
+  /* Couleurs principales — dominantes sur tout le site */
+  --color-gold: #F2C230;
+  --color-gold-dark: #D4A017;
+  --color-ivory: #FAF8F3;
+
+  /* Couleurs secondaires — issues du logo, usage ponctuel uniquement */
+  --color-espresso: #2B1A12;
+  --color-terracotta: #C1631F;
+  --color-forest: #3F6B35;
+  --color-mustard: #D9A441;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+}
